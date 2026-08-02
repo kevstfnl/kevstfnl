@@ -56,3 +56,13 @@ je prépare actuellement l’examen du titre professionnel de **Concepteur déve
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 </p>
+
+## Roadmap
+
+<p>
+  <img src="https://img.shields.io/badge/Go-À_apprendre-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rust-À_apprendre-000000?style=flat-square&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DevOps-Objectif-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+</p>
+
+Apprendre **Go**, **Rust** et les pratiques **DevOps** : CI/CD, Linux, Docker, Kubernetes et Infrastructure as Code.
