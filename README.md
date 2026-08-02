@@ -13,8 +13,9 @@
 
 ---
 
-Passionné par la programmation, j'aime concevoir des applications modernes, performantes et faciles à utiliser.
-Actuellement en alternance chez **Ri7**, pour préparer le diplôme de **Concepteur et Développeur d'Application**.
+Passionné par la programmation, j’aime concevoir des applications modernes, performantes et faciles à utiliser.
+À la suite de mon parcours chez **Ri7**, 
+je prépare actuellement l’examen du titre professionnel de **Concepteur développeur d’applications** et je recherche une nouvelle alternance ou une opportunité professionnelle.
 
 ## Stack
 
@@ -54,16 +55,4 @@ Actuellement en alternance chez **Ri7**, pour préparer le diplôme de **Concept
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-</p>
-
-## AI & Agents
-
-Passionné par l'IA appliquée au développement, je conçois des **workflows d'agents autonomes** capables d'orchestrer des tâches complexes : agrégation de données, génération de contenu, automatisation et pipelines multi-étapes.
-
-<p>
-  <img src="https://img.shields.io/badge/Anthropic_Claude-D97706?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI_Agents-6C8EF5?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-A78BFA?style=flat-square&logoColor=white"/>
 </p>
