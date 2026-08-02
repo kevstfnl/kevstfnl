@@ -65,4 +65,4 @@ je prépare actuellement l’examen du titre professionnel de **Concepteur déve
   <img src="https://img.shields.io/badge/DevOps-Objectif-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 </p>
 
-Apprendre **Go**, **Rust** et les pratiques **DevOps** : CI/CD, Linux, Docker, Kubernetes et Infrastructure as Code.
+Apprendre **Go**, **Rust** et les pratiques **DevOps** : CI/CD, Linux et Docker (Avancé), Kubernetes et Infrastructure as Code.
