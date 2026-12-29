@@ -15,7 +15,7 @@
 
 Passionné par la programmation, j’aime concevoir des applications modernes, performantes et faciles à utiliser.
 
-À la suite de mon parcours chez **Ri7**, pour le titre de **Concepteur développeur d’applications** je recherche une nouvelle alternance ou une opportunité professionnelle.
+À la suite de mon parcours chez **Ri7**, pour le titre de **Concepteur développeur d’applications**. je recherche une nouvelle alternance pour une poursuite d'etude (Master) ou une opportunité professionnelle.
 
 Je m'intéresse également à l'administration système Linux, à la conteneurisation et aux pratiques DevOps, vers lesquelles je souhaite progressivement me spécialiser.
 
